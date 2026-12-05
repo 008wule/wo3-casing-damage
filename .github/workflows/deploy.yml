@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true   # 仓库未开启 Pages 时自动开启（Source = GitHub Actions）
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
