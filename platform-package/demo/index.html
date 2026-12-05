@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>WO3 套管损伤智能识别 · 案例示范</title>
+<style>
+  html,body{margin:0;padding:0;background:#08111b}
+  #root{padding:8px}
+</style>
+</head>
+<body>
+<div id="root"><p style="color:#8fa5bb;font-family:system-ui;padding:16px">正在载入案例示范…</p></div>
+<script src="demo.js"></script>
+<script>
+  (function () {
+    var root = document.getElementById('root');
+    try {
+      root.innerHTML = '';
+      if (window.__WO3_MOUNT__) window.__WO3_MOUNT__(root);
+      else root.textContent = '示范脚本未正确加载。';
+    } catch (e) {
+      root.innerHTML = '<p style="color:#e8442e;font-family:system-ui;padding:16px">示范加载失败：' + e.message + '</p>';
+    }
+  })();
+</script>
+</body>
+</html>

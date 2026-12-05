@@ -1,0 +1,12 @@
+# 本地缓存与临时文件
+.tmp/
+.npm-cache/
+node_modules/
+__pycache__/
+*.pyc
+
+# 训练中间产物（可按需保留）
+models/best_model.pt
+
+# 课程报告文档不公开（网站运行不需要）
+docs/*.docx

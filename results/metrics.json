@@ -1,0 +1,83 @@
+{
+ "experiment_id": "wo3-cnn-20261112-201639",
+ "best_epoch": 14,
+ "test_acc": 0.9633333333333334,
+ "test_loss": 0.20052855491638183,
+ "macro_f1": 0.9638321773521297,
+ "per_class": {
+  "Normal": {
+   "precision": 0.872093023255814,
+   "recall": 1.0,
+   "f1": 0.9316770186335404,
+   "support": 75
+  },
+  "Corrosion": {
+   "precision": 1.0,
+   "recall": 0.9466666666666667,
+   "f1": 0.9726027397260274,
+   "support": 75
+  },
+  "Deformation": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 75
+  },
+  "Crack": {
+   "precision": 1.0,
+   "recall": 0.9066666666666666,
+   "f1": 0.951048951048951,
+   "support": 75
+  }
+ },
+ "confusion_matrix": [
+  [
+   75,
+   0,
+   0,
+   0
+  ],
+  [
+   4,
+   71,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   75,
+   0
+  ],
+  [
+   7,
+   0,
+   0,
+   68
+  ]
+ ],
+ "noise_curve": [
+  {
+   "noise_sigma_mm": 0.0,
+   "acc": 0.9633333333333334
+  },
+  {
+   "noise_sigma_mm": 0.05,
+   "acc": 0.9533333333333334
+  },
+  {
+   "noise_sigma_mm": 0.1,
+   "acc": 0.9466666666666667
+  },
+  {
+   "noise_sigma_mm": 0.2,
+   "acc": 0.93
+  }
+ ],
+ "counts": {
+  "train": 1400,
+  "val": 300,
+  "test": 300
+ },
+ "parameters": 23924
+}

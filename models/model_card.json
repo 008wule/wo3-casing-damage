@@ -1,0 +1,71 @@
+{
+ "name": "wo3-casing-cnn",
+ "version": "1.0.0",
+ "file": "casing_cnn.onnx",
+ "sha256": "2554705c944782c38003ae5559ee3b6d74a8a5ab70c6d7be4008907b1433b8d1",
+ "bytes": 96943,
+ "input": {
+  "name": "input",
+  "shape": [
+   1,
+   2,
+   128,
+   128
+  ],
+  "dtype": "float32",
+  "channels": [
+   "dr_inner_mm",
+   "dt_wall_mm"
+  ]
+ },
+ "output": {
+  "name": "logits",
+  "shape": [
+   1,
+   4
+  ],
+  "note": "未做 softmax；网页端自行计算"
+ },
+ "classes": [
+  "Normal",
+  "Corrosion",
+  "Deformation",
+  "Crack"
+ ],
+ "classes_zh": [
+  "正常",
+  "腐蚀",
+  "变形",
+  "破裂"
+ ],
+ "normalization": {
+  "mean": [
+   -0.004600495764586542,
+   -0.04459789899585303
+  ],
+  "std": [
+   0.7723087574855962,
+   0.38454059994002304
+  ],
+  "order": [
+   "dr",
+   "dt"
+  ]
+ },
+ "parameters": 23924,
+ "best_epoch": 14,
+ "val_acc": 0.9766666666666667,
+ "test_acc": 0.9633333333333334,
+ "macro_f1": 0.9638321773521297,
+ "opset": 17,
+ "training": {
+  "experiment_id": "wo3-cnn-20261112-201639",
+  "seed": 20261112,
+  "epochs": 30,
+  "batch_size": 32,
+  "lr": 0.001,
+  "device": "cuda",
+  "torch": "2.12.0.dev20260408+cu128"
+ },
+ "disclaimer": "在合成教学数据上训练，仅用于课程演示，不代表真实井检测结论。"
+}

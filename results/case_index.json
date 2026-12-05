@@ -1,0 +1,80 @@
+{
+ "correct": [
+  {
+   "id": "wo3-00426",
+   "true": "Normal",
+   "pred": "Normal"
+  },
+  {
+   "id": "wo3-00427",
+   "true": "Normal",
+   "pred": "Normal"
+  },
+  {
+   "id": "wo3-00428",
+   "true": "Normal",
+   "pred": "Normal"
+  },
+  {
+   "id": "wo3-00429",
+   "true": "Normal",
+   "pred": "Normal"
+  },
+  {
+   "id": "wo3-00430",
+   "true": "Normal",
+   "pred": "Normal"
+  },
+  {
+   "id": "wo3-00431",
+   "true": "Normal",
+   "pred": "Normal"
+  }
+ ],
+ "wrong": [
+  {
+   "id": "wo3-00956",
+   "true": "Corrosion",
+   "pred": "Normal",
+   "p_pred": 0.3935
+  },
+  {
+   "id": "wo3-00958",
+   "true": "Corrosion",
+   "pred": "Normal",
+   "p_pred": 0.4387
+  },
+  {
+   "id": "wo3-00959",
+   "true": "Corrosion",
+   "pred": "Normal",
+   "p_pred": 0.4491
+  },
+  {
+   "id": "wo3-00960",
+   "true": "Corrosion",
+   "pred": "Normal",
+   "p_pred": 0.4008
+  },
+  {
+   "id": "wo3-00970",
+   "true": "Corrosion",
+   "pred": "Normal",
+   "p_pred": 0.5145
+  },
+  {
+   "id": "wo3-01933",
+   "true": "Crack",
+   "pred": "Normal",
+   "p_pred": 0.4542
+  }
+ ],
+ "counts": {
+  "correct": 288,
+  "wrong": 12
+ },
+ "images": {
+  "correct": "cases_correct.jpg",
+  "error": "cases_error.jpg"
+ }
+}

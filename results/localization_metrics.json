@@ -1,0 +1,42 @@
+{
+  "pixel_iou": 0.25457548457548457,
+  "region_precision": 0.6822429906542056,
+  "region_recall": 0.6347826086956522,
+  "region_f1": 0.6576576576576575,
+  "normal_false_positive_rate": 0.0,
+  "depth_mae_m": 0.15551207421204824,
+  "angle_mae_deg": 15.799713002888005,
+  "mean_detected_regions": 0.7133333333333334,
+  "damaged_sample_detection_rate": 0.6488888888888888,
+  "threshold": 4.0,
+  "minCells": 6,
+  "split": "test",
+  "counts": {
+    "samples": 300,
+    "normal_samples": 75,
+    "damaged_samples": 225,
+    "pixel_intersection": 93251,
+    "pixel_union": 366300,
+    "region_tp": 146,
+    "region_fp": 68,
+    "region_fn": 84,
+    "damaged_samples_detected": 146,
+    "normal_samples_with_false_positive": 0,
+    "detected_regions": 214,
+    "center_error_pairs": 146
+  },
+  "definitions": {
+    "pixel_iou": "pixel_iou为整个数据集的微平均：所有样本的最终保留区域掩膜与true_mask的交集像素数之和，除以并集像素数之和；正常样本的误报像素也计入并集。",
+    "region_metrics": "真值掩膜与预测掩膜均按深度不循环、周向循环的8邻域提取连通域；有像素相交的预测/真值区域按交集像素数从大到小贪心一对一匹配，匹配对为TP，未匹配预测区域为FP，未匹配真值区域为FN。",
+    "center_errors": "depth_mae_m与angle_mae_deg仅在一对一匹配的区域对上计算；预测深度为区域像素平均深度，预测角度为JS定义的评分加权圆周均值，真值中心由真值区域像素计算（角度为不加权圆周均值）；角度误差采用0/360度环绕的绝对差，漏检和未匹配区域不产生中心误差样本。",
+    "damaged_sample_detection_rate": "损伤样本中至少一个预测区域与任意真值区域有像素相交的比例。",
+    "normal_false_positive_rate": "正常样本中开运算及最小区域过滤后仍有至少一个预测区域的比例。",
+    "mean_detected_regions": "全部测试样本（含正常样本）最终保留预测区域数的算术平均。"
+  },
+  "validation_selection": {
+    "max_normal_false_positive_rate": 0.05,
+    "selected_validation_region_f1": 0.6735751295336787,
+    "selected_validation_pixel_iou": 0.21345465839251265,
+    "selected_validation_normal_false_positive_rate": 0.0
+  }
+}
